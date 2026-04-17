@@ -30,5 +30,5 @@ curl -X POST https://hocmk210388-production.up.railway.app/ask \
 
 ## Screenshots
 - [Deployment dashboard](screenshots/dashboard.png)
-- [Service running](screenshots/running.png)
-- [Test results](screenshots/test.png)
+- [Service running](screenshots/running1.png)
+- [Test results](screenshots/test_result2.png)
